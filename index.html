@@ -1,241 +1,424 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-      <meta charset="UTF-8">
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="main.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-
-    <title>Cheffest</title>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cheffest — Fast Food &amp; Grill</title>
+  <meta name="description" content="Cheffest serves handcrafted burgers, loaded sandwiches and fresh tacos — made to order with quality ingredients. Order online or find your nearest restaurant.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" type="image/png" href="images/Logo.png">
+  <link rel="preload" as="image" href="images/Background.jpg" media="(min-width: 760px)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-    <header>
-    <section class="top">
-        <div class="nav-bar">
-            <a href="" class="wel" >Welcome</a>
-            <a href="" >Our Menu</a>
-            <a href="" >Franchise</a>
-            <a href="" >contact</a>
-        </div>
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.3 11.2a1.6 1.6 0 0 0 1.6 1.3h8.7a1.6 1.6 0 0 0 1.6-1.2l1.6-7.3H6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V5h6v2M7 7l1 12h8l1-12M10 11v5M14 11v5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13 14-14 1 9-4 14-12 14"/><path d="M5 19c3-4 7-7 11-9"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5.5 1.5 1.5 2 2.5 2C11 8 11 5 12 3z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L5 13h6l-1 9 8-11h-6l1-9z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21h3z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4l6.3 8.4L4.4 20h2.3l4.6-5.6L15.6 20H20l-6.6-8.8L19.4 4h-2.3l-4.2 5.1L9.4 4H4z"/></symbol>
+    <symbol id="i-discord" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 5.6A16 16 0 0 0 15.7 4.4l-.5 1a14.7 14.7 0 0 0-6.4 0l-.5-1A16 16 0 0 0 4.4 5.6C2 9.2 1.4 12.7 1.7 16.2a16.2 16.2 0 0 0 4.9 2.5l1-1.6a10.6 10.6 0 0 1-1.7-.8l.4-.3a11.5 11.5 0 0 0 9.8 0l.4.3c-.5.3-1.1.6-1.7.8l1 1.6a16 16 0 0 0 4.9-2.5c.4-4-.6-7.5-2.9-10.6zM8.9 14.2c-1 0-1.7-.9-1.7-2s.8-2 1.7-2 1.8.9 1.7 2c0 1.1-.7 2-1.7 2zm6.2 0c-1 0-1.7-.9-1.7-2s.8-2 1.7-2 1.8.9 1.7 2c0 1.1-.7 2-1.7 2z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 8.5H3.6V20h2.9V8.5zM5 3.5a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4zM20.4 13.4c0-3.2-1.7-4.9-4-4.9-1.8 0-2.7 1-3.2 1.7V8.5h-2.8V20h2.9v-6.1c0-1.6.6-2.6 2.1-2.6s2.1 1 2.1 2.7V20h2.9v-6.6z"/></symbol>
+  </svg>
 
-        <img class="logo" src="images/Logo.png">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-        <div class="CTA">
-          <h1> <i class="fa-solid fa-cart-arrow-down"></i></h1> 
-          <h1>  <i class="fa-solid fa-magnifying-glass"></i></h1>
-            <button>Become a Member</button>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="Cheffest — back to top">
+        <img src="images/Logo.png" alt="Cheffest — Fast Food &amp; Grill" width="100" height="100">
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#home" data-nav-link>Welcome</a></li>
+          <li><a class="nav-link" href="#menu" data-nav-link>Our Menu</a></li>
+          <li><a class="nav-link" href="#franchise" data-nav-link>Franchise</a></li>
+          <li><a class="nav-link" href="#contact" data-nav-link>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-search-jump aria-label="Search the menu">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" type="button" data-cart-open aria-label="Open cart">
+          <svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </button>
+        <button class="btn btn-primary btn-sm header-cta" type="button" data-focus-subscribe>Become a Member</button>
+        <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-controls="mobileNav" aria-expanded="false" aria-label="Open menu">
+          <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon icon-x" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile" hidden>
+      <a class="mobile-link" href="#home" data-nav-link>Welcome</a>
+      <a class="mobile-link" href="#menu" data-nav-link>Our Menu</a>
+      <a class="mobile-link" href="#franchise" data-nav-link>Franchise</a>
+      <a class="mobile-link" href="#contact" data-nav-link>Contact</a>
+      <button class="btn btn-primary" type="button" data-focus-subscribe>Become a Member</button>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Fast Food &amp; Grill</p>
+        <h1 id="hero-title">Welcome! We Made <em>Delicious</em> Food for You</h1>
+        <p class="hero-copy">Handcrafted burgers, loaded sandwiches and fresh tacos — made to order with quality ingredients and a whole lot of flavour.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Order Online <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="#about">Our Story</a>
         </div>
+      </div>
     </section>
-    <div class="header-text">
-        <!-- <img src="images/Background.png"> -->
-        <span>
-        Welcome!<br>
-        We Made Delicious <br>
-        Food for You
-        </span>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione odio quasi maxime eaque.</p>
-        <button>Order Online</button>
-    </div>
-    </header>
-    <div class="container">
-    <h1>
-        Why We are Best Food Maker
-    </h1>
-    <p>
-        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem scrambled it to make a type specimen book.
-    </p>
-    </div>
-    <div class="video">
-    <p>
-        It is a long established fact that a reader will be distracted layout. The point of using
-         Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using English.
-          Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 
-          'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes
-           by accident, sometimes on purpose It is a long established fact that a reader will be distracted by the readable content
-            of a page when looking at its layout. The normal distribution of letters, as opposed to using 'Content  Many desktop 
-            publishing packages and web page editors search for
-         'lorem ipsum' will uncover many web sites still in  humour and the like. <span>Read More</span>
-    </p>
-    <img src="images/Video.png">
-    </div>
-    <section class="menu">
-        <h1>Our Best & Delicious Menu</h1>
-        <div class="list">
-            <a href="">All</a>
-            <a href="">Bread</a>
-            <a href="">Chiffon & Rolls</a>
-            <a href="">Donut</a>
-            <a href="">Pastry & Danish</a>
-            <a href="">Cakes</a>
-            <a href="">Cookies</a>
+
+    <!-- Why Cheffest -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Why Cheffest</p>
+          <h2 id="about-title">Why We Are The Best Food Maker</h2>
+          <p>Great food starts with great ingredients. Every dish at Cheffest is prepared fresh when you order, so it reaches your table hot, crisp and full of flavour.</p>
         </div>
-        <div class="cards">
-            <div class="card">
-            <img src="images/image 1101.png">
+
+        <div class="features reveal">
+          <article class="feature">
+            <div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg></div>
+            <h3>Fresh Ingredients</h3>
+            <p>We pick quality produce, sauces and buns every day — nothing sits around waiting.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-flame"/></svg></div>
+            <h3>Made to Order</h3>
+            <p>Your burger, naan or taco is cooked only after you order it. Never reheated.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg></div>
+            <h3>Fast &amp; Friendly</h3>
+            <p>Quick service and delivery without cutting corners — dine in, take away or order online.</p>
+          </article>
+        </div>
+
+        <div class="story reveal">
+          <div class="story-media">
+            <img src="images/Video.png" alt="Chef preparing a dish in the Cheffest kitchen" width="570" height="430" loading="lazy" decoding="async">
+            <button class="story-play" type="button" data-dialog-open="storyDialog" aria-label="Play the Cheffest kitchen story video">
+              <span class="story-play-ring" aria-hidden="true"></span>
+            </button>
+          </div>
+          <div class="story-copy">
+            <p class="eyebrow">Our Story</p>
+            <h3>From a small kitchen to 20+ branches</h3>
+            <p>Cheffest started with one simple idea: serve the kind of burgers and sandwiches you would happily queue for — made with real ingredients, generous fillings and house sauces.</p>
+            <p id="storyMore" hidden>Today our kitchen team makes every order the same way: fresh, fast and full of flavour. From the 3 Layer Burger to Butter Chicken Taco, the menu keeps growing because our customers keep asking for more.</p>
+            <button class="read-more" type="button" data-read-more aria-expanded="false" aria-controls="storyMore">
+              <span data-read-more-label>Read More</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Our Menu</p>
+          <h2 id="menu-title">Our Best &amp; Delicious Menu</h2>
+          <p>Six house favourites, cooked to order. Filter by category or search for your next meal.</p>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="chips" role="group" aria-label="Filter dishes by category">
+            <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="burgers" aria-pressed="false">Burgers</button>
+            <button class="chip" type="button" data-filter="sandwiches" aria-pressed="false">Sandwiches</button>
+            <button class="chip" type="button" data-filter="tacos" aria-pressed="false">Tacos</button>
+          </div>
+          <div class="search" id="menuSearchWrap">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <label class="sr-only" for="menuSearch">Search dishes</label>
+            <input id="menuSearch" type="search" placeholder="Search dishes..." autocomplete="off">
+          </div>
+        </div>
+        <div class="menu-meta">
+          <p id="menuCount" aria-live="polite">Showing 6 of 6 dishes</p>
+          <button class="reset-filters" type="button" data-reset-filters hidden>Reset filters</button>
+        </div>
+
+        <div class="dishes reveal" id="dishGrid">
+          <article class="dish-card" data-category="burgers" data-dish-id="naan-burger" data-name="Naan Burger" data-price="2.80" data-image="images/image 1101.png">
+            <div class="dish-media">
+              <img src="images/image 1101.png" alt="Naan Burger" width="280" height="236" loading="lazy" decoding="async">
+            </div>
             <h3>Naan Burger</h3>
-            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
-            <div class="price"  >        
-             <span>$2.80</span>
-            <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
-        </div>
+            <p class="dish-desc">Juicy grilled chicken, melted cheese and smoky house sauce in warm toasted naan.</p>
+            <div class="dish-foot">
+              <p class="dish-price">$2.80</p>
+              <button class="add-btn" type="button" data-add-to-cart aria-label="Add Naan Burger to cart">
+                <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg> Add
+              </button>
             </div>
-            <div class="card">
-            <img src="images/2sandwitch.png">
+          </article>
+
+          <article class="dish-card" data-category="tacos" data-dish-id="butter-chicken-taco" data-name="Butter Chicken Taco" data-price="1.15" data-image="images/2sandwitch.png">
+            <div class="dish-media">
+              <img src="images/2sandwitch.png" alt="Butter Chicken Taco" width="330" height="236" loading="lazy" decoding="async">
+            </div>
             <h3>Butter Chicken Taco</h3>
-            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
-            <div class="price"  >        
-             <span>$1.15</span>
-            <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
-        </div>
-
+            <p class="dish-desc">Tender butter chicken, crunchy slaw and creamy sauce in a soft tortilla.</p>
+            <div class="dish-foot">
+              <p class="dish-price">$1.15</p>
+              <button class="add-btn" type="button" data-add-to-cart aria-label="Add Butter Chicken Taco to cart">
+                <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg> Add
+              </button>
             </div>
-            <div class="card">
-            <img src="images/image 1099.png">
+          </article>
+
+          <article class="dish-card" data-category="burgers" data-dish-id="chicken-burger" data-name="Chicken Burger" data-price="2.00" data-image="images/image 1099.png">
+            <div class="dish-media">
+              <img src="images/image 1099.png" alt="Chicken Burger" width="270" height="230" loading="lazy" decoding="async">
+            </div>
             <h3>Chicken Burger</h3>
-            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
-            <div class="price"  >        
-             <span>$2.00</span>
-            <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
-        </div>
+            <p class="dish-desc">Crispy chicken fillet, cheddar, lettuce and pickles in a soft sesame bun.</p>
+            <div class="dish-foot">
+              <p class="dish-price">$2.00</p>
+              <button class="add-btn" type="button" data-add-to-cart aria-label="Add Chicken Burger to cart">
+                <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg> Add
+              </button>
             </div>
-        </div>
-        <div class="cards">
-            <div class="card">
-            <img src="images/image 1100.png">
+          </article>
+
+          <article class="dish-card" data-category="sandwiches" data-dish-id="cheese-chicken-naan" data-name="Cheese Chicken Naan" data-price="2.50" data-image="images/image 1100.png">
+            <div class="dish-media">
+              <img src="images/image 1100.png" alt="Cheese Chicken Naan" width="270" height="230" loading="lazy" decoding="async">
+            </div>
             <h3>Cheese Chicken Naan</h3>
-            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
-            <div class="price"  >        
-             <span>$2.50</span>
-            <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
-        </div>
+            <p class="dish-desc">Melty cheese chicken, crisp fries and fresh salad wrapped in soft naan.</p>
+            <div class="dish-foot">
+              <p class="dish-price">$2.50</p>
+              <button class="add-btn" type="button" data-add-to-cart aria-label="Add Cheese Chicken Naan to cart">
+                <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg> Add
+              </button>
             </div>
+          </article>
 
-            <div class="card" id="one">
-            <img src="images/wepik-export-20231110224229QsI4 1.png">
+          <article class="dish-card" data-category="burgers" data-dish-id="3-layer-burger" data-name="3 Layer Burger" data-price="4.99" data-image="images/wepik-export-20231110224229QsI4 1.png">
+            <div class="dish-media">
+              <span class="dish-tag">Bestseller</span>
+              <img src="images/wepik-export-20231110224229QsI4 1.png" alt="3 Layer Burger" width="228" height="236" loading="lazy" decoding="async">
+            </div>
             <h3>3 Layer Burger</h3>
-            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
-            <div class="price"  >        
-             <span>$4.99</span>
-            <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
-        </div>
+            <p class="dish-desc">Three stacked patties layered with cheese, crispy onions and house sauce.</p>
+            <div class="dish-foot">
+              <p class="dish-price">$4.99</p>
+              <button class="add-btn" type="button" data-add-to-cart aria-label="Add 3 Layer Burger to cart">
+                <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg> Add
+              </button>
             </div>
+          </article>
 
-            <div class="card" id="two">
-            <img src="images/Image (1).png">
+          <article class="dish-card" data-category="sandwiches" data-dish-id="sandwich" data-name="Sandwich" data-price="2.80" data-image="images/Image (1).png">
+            <div class="dish-media">
+              <img src="images/Image (1).png" alt="Sandwich" width="330" height="236" loading="lazy" decoding="async">
+            </div>
             <h3>Sandwich</h3>
-            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
-            <div class="price"  >        
-             <span>$2.80</span>
-            <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
-        </div>
-
-
+            <p class="dish-desc">Triple-decker toasted sandwich with grilled chicken, cheese and fresh greens.</p>
+            <div class="dish-foot">
+              <p class="dish-price">$2.80</p>
+              <button class="add-btn" type="button" data-add-to-cart aria-label="Add Sandwich to cart">
+                <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg> Add
+              </button>
             </div>
+          </article>
+        </div>
 
+        <div class="empty" id="menuEmpty" hidden>
+          <p>No dishes match your search.</p>
+          <button class="btn btn-ghost btn-sm" type="button" data-reset-filters>Clear filters</button>
         </div>
-        <button>See All</button>
+      </div>
+    </section>
 
-    </section >
-    <div class="counter">
-        <h1 class="head">We believe in making quality food</h1>
+    <!-- Stats -->
+    <section class="stats-section" id="stats" aria-labelledby="stats-title">
+      <div class="wrap">
+        <div class="section-head section-head--tight reveal">
+          <p class="eyebrow">By the Numbers</p>
+          <h2 id="stats-title">We Believe in Making Quality Food</h2>
+        </div>
+        <div class="stats-panel reveal">
+          <div class="stat"><strong>2M+</strong><span>Happy Customers</span></div>
+          <div class="stat"><strong>98%</strong><span>Customer Satisfaction</span></div>
+          <div class="stat"><strong>20+</strong><span>Our Branches</span></div>
+          <div class="stat"><strong>100+</strong><span>Team Members</span></div>
+        </div>
+      </div>
+    </section>
 
-        <div class="stats">
-        <div class="customer">
-             <h1>2M+</h1>
-             <p>Happy Customer</p>
+    <!-- Franchise -->
+    <section class="section franchise" id="franchise" aria-labelledby="franchise-title">
+      <div class="wrap">
+        <div class="franchise-card reveal">
+          <div class="franchise-copy">
+            <p class="eyebrow eyebrow--dark">Franchise</p>
+            <h2 id="franchise-title">Start The Adventure Today And Become a Franchisee</h2>
+            <p>Bring the Cheffest kitchen to your city. We are looking for passionate partners who want to run a food business with a menu people already love.</p>
+            <button class="btn btn-dark" type="button" data-focus-subscribe>Become a Franchisee <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+          <div class="franchise-art" aria-hidden="true">
+            <img class="franchise-burger" src="images/wepik-export-20231110224229QsI4 1.png" alt="" width="228" height="236" loading="lazy" decoding="async">
+          </div>
         </div>
-        <div class="satis">
-            <h1>98%</h1>
-            <p>Customer Satisfcation</p>
+      </div>
+    </section>
 
+    <!-- Newsletter -->
+    <section class="section support-section" id="support" aria-labelledby="support-title">
+      <div class="wrap">
+        <div class="support-card reveal">
+          <p class="eyebrow">Newsletter</p>
+          <h2 id="support-title">For More Support</h2>
+          <p>Be the first to hear about new menu items, seasonal offers and franchise opportunities.</p>
+          <form class="subscribe-form" id="subscribeForm" novalidate>
+            <label class="sr-only" for="subscribeEmail">Email address</label>
+            <input id="subscribeEmail" name="email" type="email" placeholder="Enter your email" autocomplete="email" required>
+            <button class="btn btn-dark" type="submit">Subscribe</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          <p class="form-note">Demo form — nothing is sent or stored.</p>
         </div>
-        <div class="branch">
-            <h1>20+</h1>
-            <p>Our Branches</p>
-        </div>
-        <div class="employee">
-            <h1>100+</h1>
-            <p>Total Employee</p>
-        </div>
-        </div>
-        
+      </div>
+    </section>
 
+    <!-- Locations -->
+    <section class="section location" id="contact" aria-labelledby="contact-title">
+      <div class="wrap location-grid">
+        <div class="location-copy reveal">
+          <p class="eyebrow">Our Restaurants</p>
+          <h2 id="contact-title">Where to Find Us?</h2>
+          <p>Want to enjoy a superb meal with family, friends or colleagues? Visit one of our 20+ branches — or get in touch and we&rsquo;ll point you to the closest one.</p>
+          <button class="btn btn-primary" type="button" data-dialog-open="mapDialog">
+            <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Find The Nearest Cheffest
+          </button>
+        </div>
+        <div class="map-card reveal">
+          <img src="images/MAP.png" alt="Map preview of Cheffest restaurant locations" width="483" height="470" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="foot-brand">
+          <img src="images/Logo.png" alt="Cheffest — Fast Food &amp; Grill" width="100" height="100" loading="lazy" decoding="async">
+          <p>Fast food &amp; grill made fresh and served fast — burgers, sandwiches and tacos your whole table will love.</p>
+          <div class="socials" aria-label="Social media">
+            <span class="social" role="img" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg></span>
+            <span class="social" role="img" aria-label="X"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></span>
+            <span class="social" role="img" aria-label="Discord"><svg class="icon" aria-hidden="true"><use href="#i-discord"/></svg></span>
+            <span class="social" role="img" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></span>
+          </div>
+        </div>
+        <div>
+          <h3 class="foot-title">Our Products</h3>
+          <ul class="foot-list">
+            <li><a class="foot-link" href="#menu">Our Menu</a></li>
+            <li><button class="foot-link" type="button" data-filter-link="burgers">Burgers</button></li>
+            <li><button class="foot-link" type="button" data-filter-link="sandwiches">Sandwiches</button></li>
+            <li><button class="foot-link" type="button" data-filter-link="tacos">Tacos</button></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="foot-title">Explore</h3>
+          <ul class="foot-list">
+            <li><a class="foot-link" href="#about">Why Cheffest</a></li>
+            <li><a class="foot-link" href="#franchise">Franchise</a></li>
+            <li><a class="foot-link" href="#support">For More Support</a></li>
+            <li><a class="foot-link" href="#contact">Our Restaurants</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="foot-title">We Accept</h3>
+          <div class="pay-row">
+            <span class="pay"><img src="images/Mastercard.png" alt="Mastercard" width="66" height="41" loading="lazy" decoding="async"></span>
+            <span class="pay"><img src="images/Visa.png" alt="Visa" width="115" height="37" loading="lazy" decoding="async"></span>
+            <span class="pay pay--amex"><img src="images/Group.png" alt="American Express" width="95" height="50" loading="lazy" decoding="async"></span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Cheffest. All rights reserved.</p>
+        <p>Made fresh. Served fast.</p>
+      </div>
     </div>
-    <div class="adv">
-        <h1>Start The Adventure Today And Become a Franchisee</h1>
-        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been 
-                the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it
-                to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting,
-                remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages,
-                and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
-        </p>
+  </footer>
 
+  <!-- Story dialog -->
+  <dialog class="modal" id="storyDialog" aria-labelledby="storyDialogTitle">
+    <h3 id="storyDialogTitle">Our Kitchen Story</h3>
+    <p>The Cheffest kitchen video is coming soon — behind-the-scenes clips, new menu drops and the people behind your favourite burgers.</p>
+    <button class="btn btn-primary btn-sm" type="button" data-dialog-close>Close</button>
+  </dialog>
+
+  <!-- Map dialog -->
+  <dialog class="modal modal--map" id="mapDialog" aria-labelledby="mapDialogTitle">
+    <h3 id="mapDialogTitle">Find Your Nearest Cheffest</h3>
+    <img src="images/MAP.png" alt="Map preview of Cheffest restaurant locations" width="483" height="470" loading="lazy" decoding="async">
+    <p>The branch locator isn&rsquo;t connected in this static version — this map is a preview.</p>
+    <button class="btn btn-primary btn-sm" type="button" data-dialog-close>Close</button>
+  </dialog>
+
+  <!-- Cart drawer -->
+  <dialog class="cart" id="cartDialog" aria-labelledby="cartTitle">
+    <div class="cart-head">
+      <h3 id="cartTitle">Your Order</h3>
+      <button class="icon-btn" type="button" data-cart-close aria-label="Close cart">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
     </div>
-    <div class="support">
-        <h1>For More Support</h1>
-        <div class="input">
-            <input type="email" placeholder="Enter email">
-            <button type="submit">Subscribe</button>
-        </div>
+    <div class="cart-body">
+      <div class="cart-empty" id="cartEmpty">
+        <svg class="cart-empty-icon" aria-hidden="true"><use href="#i-cart"/></svg>
+        <p>Your cart is empty.</p>
+        <p class="cart-empty-sub">Add something delicious from the menu.</p>
+        <button class="btn btn-primary btn-sm" type="button" data-browse-menu>Browse Menu</button>
+      </div>
+      <ul class="cart-list" id="cartList"></ul>
     </div>
-    <div class="loc">
-        <div class="text">
-            <p id="ques"> Our Restaurants. Where to Find Us?</p>
-            <p>Want to have a superb meal in an exceptional setting with family,
-                 friends or work colleagues, here are the addresses of our restaurants.
-                </p>
-            <button>Find The Nearest Cheffest</button>    
-
-        </div>
-        <div class="map">
-            <img src="images/MAP.png">
-
-        </div>
+    <div class="cart-foot" id="cartFoot" hidden>
+      <div class="cart-total"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+      <p class="cart-foot-note">Prices in USD.</p>
+      <button class="btn btn-primary cart-checkout" type="button" data-cart-checkout>Checkout</button>
+      <button class="cart-clear" type="button" data-cart-clear>Clear cart</button>
+      <p class="cart-notice" id="cartNotice" role="status" hidden>Checkout isn&rsquo;t connected in this static demo — no order was placed and no payment was taken.</p>
     </div>
-    <footer>
-        <div class="stat">
-            <div class="product">
-                <p>Our Products</p>
-                <a href="">Our menus</a>
-                <a href="">Our burgers</a>
-                <a href="">Our times sides</a>
-                <a href="">Our naandwiches</a>
-            </div>
-            <div class="info">
-                <p>legal information</p>
-                <a href="">Legal Notice</a>
+  </dialog>
 
-            </div>
-            <div class="contact">
-                <p>Contact us</p>
-                <a href="">Contacts</a>
-                <a href="">Our addresses</a>
-                <a href="">Become a Times Square franchisee</a>
-            </div>
-            <div class="accept">
-                <p>We accept</p>
-                <img id="first" src="images/Mastercard.png">
-                <img id="vesa" src="images/Visa.png">
-                <img id="third" src="images/Group.png">
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-            </div>    
-        </div>
-        <hr>
-        <div class="foot">
-            <div class="icons">
-                <i class="fa-brands fa-facebook"></i>
-                <i class="fa-brands fa-twitter"></i>
-                <i class="fa-brands fa-discord"></i>
-                <i class="fa-brands fa-linkedin"></i>
-
-            </div>
-            
-            <span>© 2024 Nayef All rights reserved.</span>
-            
-        </div>
-
-    </footer>
-
+  <script src="main.js" defer></script>
 </body>
 </html>
